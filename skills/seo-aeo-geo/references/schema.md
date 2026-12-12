@@ -293,7 +293,7 @@ Notes:
 }
 ```
 
-Use the most specific subtype (`Restaurant`, `Plumber`, `LegalService`, `MedicalClinic`). One location per page. Closed all day: `"opens": "00:00", "closes": "00:00"`; open 24 hours: `"00:00"` to `"23:59"`. Latitude and longitude need at least 5 decimal places; write them as numbers. [source](https://developers.google.com/search/docs/appearance/structured-data/local-business)
+Use the most specific subtype (`Restaurant`, `Plumber`, `LegalService`, `MedicalClinic`). One location per page. Closed all day: `"opens": "00:00", "closes": "00:00"`; open 24 hours: `"00:00"` to `"23:59"`. Latitude and longitude need at least 5 decimal places; write them as numbers (remove the quotes around the placeholders in the template). [source](https://developers.google.com/search/docs/appearance/structured-data/local-business)
 
 ### 5.5 VideoObject
 
@@ -321,7 +321,7 @@ Use the most specific subtype (`Restaurant`, `Plumber`, `LegalService`, `Medical
 }
 ```
 
-Add it only on a page where people can actually watch the video. `Clip` needs `name`, `startOffset` (seconds, as a number) and `url`. [source](https://developers.google.com/search/docs/appearance/structured-data/video)
+Add it only on a page where people can actually watch the video. `Clip` needs `name`, `startOffset` (seconds, as a number: remove the quotes around the placeholder) and `url`. [source](https://developers.google.com/search/docs/appearance/structured-data/video)
 
 ### 5.6 SoftwareApplication
 

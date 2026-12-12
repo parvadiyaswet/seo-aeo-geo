@@ -25,7 +25,7 @@ Answer lengths such as "40-60 words" (rule of thumb) come from observed featured
 
 ## Key current facts about Google features [Documented, checked 2026-12-12; verify before each audit]
 
-- **FAQ rich results: retired for all sites.** Limited to well-known authoritative government and health sites from August 2023 [source](https://developers.google.com/search/blog/2023/08/howto-faq-changes), then switched off entirely: Google's FAQPage documentation states "This feature will no longer appear in Google Search starting May 7, 2026", and in June 2026 that "The FAQ rich result feature is no longer shown in Google Search results" [source](https://developers.google.com/search/docs/appearance/structured-data/faqpage). Trade press reports that the Search Console FAQ report and Rich Results Test support were removed in June 2026 and Search Console API support in August 2026 (not confirmed on a Google page we could read). The `FAQPage` vocabulary itself is still valid schema.org, and sites are not required to remove accurate markup. Never promise FAQ rich results. See `schema.md` for the full list of retired rich-result types.
+- **FAQ rich results: retired for all sites.** Limited to well-known authoritative government and health sites from August 2023 [source](https://developers.google.com/search/blog/2023/08/howto-faq-changes), then switched off entirely: Google stopped showing FAQ rich results on 7 May 2026 and later removed the FAQPage documentation [source](https://developers.google.com/search/updates). Trade press reports that the Search Console FAQ report and Rich Results Test support were removed in June 2026 and Search Console API support in August 2026 (not confirmed on a Google page we could read). The `FAQPage` vocabulary itself is still valid schema.org, and sites are not required to remove accurate markup. Never promise FAQ rich results. See `schema.md` for the full list of retired rich-result types.
 - **HowTo rich results: removed in 2023.** Google stopped showing them on mobile in August 2023 and on desktop from 13 September 2023 [source](https://developers.google.com/search/blog/2023/08/howto-faq-changes). The schema type is still valid vocabulary but produces no Google rich result; it no longer appears in Google's structured data gallery [source](https://developers.google.com/search/docs/appearance/structured-data/search-gallery).
 - **QAPage (Q&A)**: still in Google's gallery [source](https://developers.google.com/search/docs/appearance/structured-data/search-gallery). For pages where users submit answers to one question (forums, community Q&A). Not for publisher-written FAQs.
 - **Speakable**: still listed, still **beta**. Works only for news content (marked on `Article` or `WebPage`), for users in the US with Google Home devices set to English, and for English-language publishers [source](https://developers.google.com/search/docs/appearance/structured-data/speakable). Not a general voice-search lever.
@@ -434,11 +434,11 @@ If time is short, work in this order (each step links to the checks above):
 | Entity and local (use local weights only for local businesses; otherwise fold into entity) | 15% | 21-28 |
 | Internal linking | 10% | 29-31 |
 
-FAQ/HowTo markup (13-14) and voice checks (15-17) are reported as findings but carry little weight, because their direct SERP benefit is limited or retired. Per category: a Critical fail caps it at 30; each High fail subtracts 20; Medium 10; Low 5.
+FAQ/HowTo markup (13-14) and voice checks (15-17) are reported as findings but carry little weight, because their direct SERP benefit is limited or retired. For a standalone AEO review only: per category, a Critical fail caps it at 30; each High fail subtracts 20; Medium 10; Low 5. In quick and full audits, use the deductions in `audit-workflow.md` section 5 instead.
 
 ## Sources (checked 2026-12-12)
 
-- Google, FAQPage structured data (deprecation notices of May and June 2026): https://developers.google.com/search/docs/appearance/structured-data/faqpage
+- Google Search Central, documentation updates log (FAQ rich result retirement, May 2026): https://developers.google.com/search/updates
 - Google Search Central blog, Changes to HowTo and FAQ rich results (August 2023, updated September 2023): https://developers.google.com/search/blog/2023/08/howto-faq-changes
 - Google, structured data search gallery: https://developers.google.com/search/docs/appearance/structured-data/search-gallery
 - Google, Speakable (beta): https://developers.google.com/search/docs/appearance/structured-data/speakable

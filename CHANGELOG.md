@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.1 (2026-12-13)
+
+- Googlebot verification no longer accepts `googleusercontent.com` (any Google Cloud
+  customer resolves there).
+- GEO and AEO rubrics are marked as standalone; quick and full audits use the
+  deductions in audit-workflow.md, so scores are consistent.
+- FTC review rule summarized accurately (fake, paid-for-sentiment and undisclosed
+  insider reviews), marked as not legal advice.
+- FAQ retirement and PageSpeed API sources corrected; YMYL factual-error cap is 39
+  everywhere; robots.ts example matches the robots.txt template.
+- Example audit: a missing reviewer on YMYL pages is now High, range 71 to 94.
+- README: new Responsible use section (own sites only, no affiliation, not legal
+  advice).
+
 ## 1.1.0 (2026-12-12)
 
 Accuracy and usability release.

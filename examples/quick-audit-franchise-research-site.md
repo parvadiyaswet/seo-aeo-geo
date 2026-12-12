@@ -23,7 +23,7 @@ Not available: PageSpeed Insights (keyless API returned HTTP 429; local Lighthou
 
 ## Executive summary
 
-- **Overall Search Everywhere Score: 71 to 97 (estimate range, low coverage).**
+- **Overall Search Everywhere Score: 71 to 94 (estimate range, low coverage; "Needs work" to "Excellent").**
   Everything checked was in very good shape. The range is wide only because a
   quick audit runs about a quarter of the checks; a full audit would narrow it.
 - **What already works well:** pages are indexable and fast to respond, AI
@@ -51,20 +51,21 @@ is shared out. Caps follow the coverage rule: a category can score at most
 | Technical | 100 | 11 checks, about 28% | 71 | 17 | None found in what was checked |
 | Performance & Accessibility | N/A | 0% | N/A | (8, shared out) | PageSpeed rate-limited |
 | On-page & Content | 98 | 8 checks, about 27% | 71 | 17 | Homepage has no "last updated" date |
-| E-E-A-T | 95 | 6 checks, about 24% | 70 | 25 | No named reviewer on YMYL profile pages |
+| E-E-A-T | 88 | 6 checks, about 24% | 70 | 25 | No named reviewer on YMYL profile pages |
 | Schema | 93 | 5 checks, about 33% | 73 | 8 | Organization has no `sameAs` |
 | GEO | N/A | about 18% | N/A | 15 | Too few checks for a score; all checks passed |
 | AEO | N/A | about 12% | N/A | 10 | Too few checks for a score |
-| **Overall** | **97** (uncapped) | | **71** (capped) | 67 used | |
+| **Overall** | **94** (uncapped) | | **71** (capped) | 67 used | |
 
 Math: capped = (17x71 + 17x71 + 25x70 + 8x73) / 67 = 70.9; uncapped =
-(17x100 + 17x98 + 25x95 + 8x93) / 67 = 96.8.
+(17x100 + 17x98 + 25x88 + 8x93) / 67 = 94.2. E-E-A-T is 88 because the
+missing reviewer on YMYL pages is a High finding (minus 12).
 
 ## Top 5 fixes
 
 | # | Fix | Severity | Impact | Effort | Category | Where |
 |---|---|---|---|---|---|---|
-| 1 | Add a named reviewer with real, checkable credentials to franchise profile pages, shown on the page and as `reviewedBy` in the WebPage JSON-LD | Medium | High | Low | E-E-A-T | Profile page template |
+| 1 | Add a named reviewer with real, checkable credentials to franchise profile pages, shown on the page and as `reviewedBy` in the WebPage JSON-LD | High | High | Low | E-E-A-T | Profile page template |
 | 2 | Add `sameAs` links (LinkedIn, X, Crunchbase or similar official profiles) to the Organization JSON-LD | Medium | Medium | Low | Schema | Site-wide JSON-LD |
 | 3 | Add a 40 to 60 word answer paragraph under the homepage H1 that states the typical cost range the site covers, with a link to the methodology | Low | Medium | Low | AEO | Homepage |
 | 4 | Show "Data last updated: <date>" on the homepage | Low | Low | Low | On-page | Homepage |
@@ -91,7 +92,7 @@ Math: capped = (17x71 + 17x71 + 25x70 + 8x73) / 67 = 70.9; uncapped =
 - Organization JSON-LD links `publishingPrinciples`, `correctionsPolicy` and
   `ethicsPolicy`, and the founder has an author page with Person schema.
 
-### E-E-A-T: no named reviewer on profile pages (Medium)
+### E-E-A-T: no named reviewer on profile pages (High)
 
 - **Evidence:** `/franchise/7-brew` Article `author` is the Organization; no
   person is named as author or reviewer on the page.
@@ -119,7 +120,7 @@ Math: capped = (17x71 + 17x71 + 25x70 + 8x73) / 67 = 70.9; uncapped =
 Core Web Vitals and Lighthouse, accessibility, internal-link depth across the
 site, duplicate and thin pages at scale, off-site brand mentions, live checks
 of whether ChatGPT, Perplexity or Google AI Overviews cite the site. A full
-audit covers these and would narrow the 71 to 97 range.
+audit covers these and would narrow the 71 to 94 range.
 
 ## Is a full audit worth it?
 

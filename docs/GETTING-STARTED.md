@@ -78,7 +78,7 @@ in a few words; it uses this to weigh the scores.
 You get:
 
 - **A score or a score range.** A quick check runs only part of the checks, so
-  it shows a range such as "71 to 97". That is honest, not a bug. A full audit
+  it shows a range such as "71 to 94". That is honest, not a bug. A full audit
   narrows it.
 - **What already works.** Keep these.
 - **The top fixes,** each with the evidence (the exact URL, file or measured

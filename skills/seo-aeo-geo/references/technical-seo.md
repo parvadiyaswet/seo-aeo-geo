@@ -98,7 +98,7 @@ robots.txt is a plain text file at the root of the site that tells crawlers whic
 | No reliance on unsupported directives | `Crawl-delay`, `Noindex:` in robots.txt | Google supports only `user-agent`, `allow`, `disallow` and `sitemap` and ignores the rest ([source](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt)). Bing and some AI crawlers (for example Anthropic's) honour `Crawl-delay` | Use server capacity and `noindex` meta/header instead | Low |
 | AI crawler policy is deliberate | Look for `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Google-Extended`, `Applebot-Extended`, `CCBot` groups, and CDN-level bot blocking (e.g. Cloudflare AI bot blocking) | Policy matches the owner's intent. Training bots and AI search bots are separate tokens: blocking `GPTBot` or `ClaudeBot` signals "no training use" but does not remove you from ChatGPT search or Claude search, which follow `OAI-SearchBot` / `Claude-SearchBot` ([OpenAI](https://developers.openai.com/api/docs/bots), [Anthropic](https://support.claude.com/en/articles/8896518)). `Google-Extended` does not affect inclusion or ranking in Google Search ([source](https://developers.google.com/crawling/docs/google-extended)) | Write one group per token; check CDN/WAF rules too, since they block before robots.txt is ever read | High if AI search bots are blocked unintentionally |
 
-Notes: a crawler obeys only the single most specific `User-agent` group that matches it; it does not also apply the `*` group. Several groups naming the same bot are merged. Inside a group, the rule with the longest matching path wins, and on a tie Google picks the less restrictive rule ([source](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt)). User-triggered fetchers (for example a person asking ChatGPT to open a link) may not follow robots.txt; OpenAI says robots.txt rules "may not apply" to `ChatGPT-User` ([source](https://developers.openai.com/api/docs/bots)). Google has said it intends to support a shared AI-training preference token (`__usage_ai-training`) in early 2027 ([source](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)); re-check its status before recommending it.
+Notes: a crawler obeys only the single most specific `User-agent` group that matches it; it does not also apply the `*` group. Several groups naming the same bot are merged. Inside a group, the rule with the longest matching path wins, and on a tie Google picks the less restrictive rule ([source](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt)). User-triggered fetchers (for example a person asking ChatGPT to open a link) may not follow robots.txt; OpenAI says robots.txt rules "may not apply" to `ChatGPT-User` ([source](https://developers.openai.com/api/docs/bots)). Google has said it intends to support a shared AI-training preference token (`__usage_ai-training`) in early 2027 ([source](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)); re-check its status before recommending it.
 
 #### How to fix, step by step: robots.txt
 
@@ -145,7 +145,7 @@ Notes: a crawler obeys only the single most specific `User-agent` group that mat
      return {
        rules: [
          { userAgent: '*', allow: '/', disallow: ['/cart', '/checkout', '/account', '/search'] },
-         { userAgent: ['GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot'], disallow: '/' },
+         { userAgent: ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot'], disallow: '/' },
        ],
        sitemap: 'https://www.example.com/sitemap.xml',
      }
@@ -598,7 +598,7 @@ Crawl budget (how many URLs Google is willing and able to fetch) is mostly a con
 
 | Check | How to verify | Pass / fail | Fix | Severity |
 |---|---|---|---|---|
-| Verified bot hits | Filter access logs by UA, then verify via reverse DNS (the IP should resolve to `googlebot.com`, `google.com` or `googleusercontent.com`, and the name should resolve back to the same IP) or Google's published IP ranges ([source](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot)) | Fake Googlebots excluded before analysis | n/a | n/a |
+| Verified bot hits | Filter access logs by UA, then verify via reverse DNS (for Googlebot the IP should resolve to `googlebot.com` or `google.com` (never accept `googleusercontent.com`, which any Google Cloud customer can have; only user-triggered fetchers use `gae.googleusercontent.com`), and the name should resolve back to the same IP) or Google's published IP ranges ([source](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot)) | Fake Googlebots excluded before analysis | n/a | n/a |
 | Crawl distribution | Group hits by directory and status | Key sections crawled regularly; few hits on parameters, redirects, 404s | Fix linking and traps | Medium |
 | Status mix for bots | Count 3xx/4xx/5xx served to bots | 5xx near zero; 3xx and 4xx a small share | Fix sources | High if 5xx |
 | Fresh pages discovered | Time from publish to first bot hit | Days, not weeks, for important pages (rule of thumb) | Sitemaps with accurate `lastmod`, internal links from crawled hubs | Low |

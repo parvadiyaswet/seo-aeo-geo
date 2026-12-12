@@ -409,7 +409,7 @@ Hard caps (apply after scoring):
 - Page not indexable by mistake (X1/X2 fail): cap at 20.
 - Critical intent mismatch (S1 Critical): cap at 50, because on-page polish cannot overcome the wrong page type.
 - Doorway, scraped, or hidden-text content (D2, D3, C9 fail): cap at 30.
-- YMYL page with a factual error (C7 fail): cap at 40.
+- YMYL page with a factual error (C7 fail): cap at 39 (same gate as `eeat.md`).
 
 Grade bands:
 - 85-100 Strong: maintain, refresh on schedule, focus on links and CTR tests.

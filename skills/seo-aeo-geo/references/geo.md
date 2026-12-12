@@ -534,10 +534,12 @@ Score each category 0-100 from the checks above, then weight. Weights reflect wh
 |---|---|---|---|
 | AI crawler access and indexability | 25% | 1-7 | Documented: blocked or unindexed means invisible |
 | Passage citability | 30% | 8-14 | Research plus extraction mechanics |
-| Trust and freshness (authorship, dates, sources) | 15% | 15-16, 12 | Documented quality guidance, heuristic for AI |
+| Trust and freshness (authorship, dates, sources) | 15% | 15-16 | Documented quality guidance, heuristic for AI |
 | Off-site brand and entity presence | 20% | 20-24 | Heuristic, strongly observed |
 | Structured data and entity markup | 8% | 17-18 | Documented for Google; heuristic for AI |
 | llms.txt and agent-friendly extras | 2% | 19 | Speculative |
+
+This rubric is for a standalone GEO review of one page or site. In quick and full audits, score GEO with the deductions in `audit-workflow.md` section 5 instead, so every category uses the same scale.
 
 Category scoring: a Critical fail caps the category at 30; each High fail subtracts 20; Medium 10; Low 5; floor 0.
 

@@ -143,6 +143,13 @@ merged, rewritten and de-duplicated here. Licenses are in
 | [clawfu-skills](https://github.com/guia-matthieu/clawfu-skills) (audience-research) | Guia | MIT |
 | [claude-skills](https://github.com/ckorhonen/claude-skills) (content-trend-researcher) | Chris Korhonen | MIT |
 
+## Responsible use
+
+- **Only audit sites you own or are allowed to test.** The scanner sends a handful of ordinary requests (the page, robots.txt, the sitemap, llms.txt and one 404 check), and `--bot-check` repeats the page request with search and AI bot user-agent strings. Use `--bot-check` on your own sites only.
+- **Your data stays with you.** The skill has no tracking. Optional tools (PageSpeed Insights, Search Console) use your own accounts and keys; keep keys out of chats and commits.
+- **Not legal, financial or medical advice.** Notes on FTC rules, disclosures and YMYL topics explain what official sources say; ask a qualified professional about your own situation.
+- **No guarantees.** Search engines and AI assistants decide rankings and citations themselves. This project improves the odds; it cannot promise results.
+- **Trademarks.** Google, Bing, ChatGPT, OpenAI, Claude, Anthropic, Perplexity, Gemini, Copilot and other names belong to their owners and are used only to describe compatibility. This project is independent and not affiliated with or endorsed by any of them.
 ## Contributing
 
 Issues and pull requests are welcome: new checks, corrections when search

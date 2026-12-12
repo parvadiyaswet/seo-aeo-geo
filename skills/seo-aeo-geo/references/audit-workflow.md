@@ -630,7 +630,7 @@ homepage alone overstates them.
    Never guess Core Web Vitals.
 
 PageSpeed Insights API details
-[[source](https://developers.google.com/speed/docs/insights/v5/reference/pagespeedapi/runpagespeed)]:
+[[source](https://developers.google.com/speed/docs/insights/rest/v5/pagespeedapi/runpagespeed)]:
 - Endpoint (one `category` parameter per category; without any, only
   Performance runs; `strategy` defaults to desktop, so set `mobile`):
 
@@ -725,6 +725,6 @@ What the agent must not do in those 10 minutes:
 - Google Search Central blog, generative AI performance reports (June 2026): https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports
 - GA4, traffic-source dimensions and default channel group (AI Assistant channel; AI Overviews count as Organic Search): https://support.google.com/analytics/answer/9756891
 - Bing Webmaster Tools, AI Performance public preview: https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
-- PageSpeed Insights API, runPagespeed reference (parameters, categories, strategy): https://developers.google.com/speed/docs/insights/v5/reference/pagespeedapi/runpagespeed
+- PageSpeed Insights API, runPagespeed REST reference (parameters, categories, strategy): https://developers.google.com/speed/docs/insights/rest/v5/pagespeedapi/runpagespeed
 - PageSpeed Insights API, get started (API key): https://developers.google.com/speed/docs/insights/v5/get-started
 - Lighthouse CLI documentation (flags, Node requirement): https://github.com/GoogleChrome/lighthouse

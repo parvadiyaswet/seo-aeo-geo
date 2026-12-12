@@ -296,7 +296,7 @@ How we tested
 
 Recipe AU5: click every "as featured in" logo and award. Keep only ones that link to real coverage. Remove the rest today. Fabricated claims trigger the lowest cap in the rubric.
 
-Recipe TR13: search `[brand] reviews`, `[brand] complaints`, `[brand] scam`, and the regulator's register. Answer public complaints politely with what was fixed. Fix the root cause before asking happy customers for reviews. Never buy or write reviews (illegal in the US since October 21, 2024 under the FTC rule).
+Recipe TR13: search `[brand] reviews`, `[brand] complaints`, `[brand] scam`, and the regulator's register. Answer public complaints politely with what was fixed. Fix the root cause before asking happy customers for reviews. Never fake reviews. In the US, the FTC rule in effect since 21 October 2024 prohibits fake or AI-generated reviews, paying for reviews that must be positive or negative, and undisclosed reviews by staff or insiders; civil penalties can apply ([source](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers)). This is a summary, not legal advice.
 
 ---
 
@@ -381,7 +381,7 @@ Expertise is the one dimension quick fixes cannot fake: if the author does not k
 
 ## What not to do
 
-- Do not invent credentials, reviewers, testimonials, awards, or "as seen in" logos. This is deceptive, is among the clearest low-quality signals in the guidelines, and fake reviews and testimonials are unlawful in the US under the FTC rule.
+- Do not invent credentials, reviewers, testimonials, awards, or "as seen in" logos. This is deceptive, is among the clearest low-quality signals in the guidelines, and the FTC rule prohibits fake reviews and testimonials in the US.
 - Do not bump dates without real updates.
 - Do not mass-produce pages (by AI or templates) mainly to rank; that is scaled content abuse.
 - Do not buy an expired domain to borrow its old reputation for unrelated content (expired domain abuse).
