@@ -1,6 +1,6 @@
 {
   "name": "seo-aeo-geo",
-  "title": "seo-aeo-geo: SEO, AEO, GEO and E-E-A-T audits in one agent skill",
+  "title": "seo-aeo-geo: SEO, AEO, GEO and E-E-A-T audit skill",
   "description": "One agent skill for SEO, answer engine optimization (AEO), generative engine optimization (GEO) and E-E-A-T audits. Works in Claude Code, Codex, Cursor, Gemini CLI and Copilot.",
   "language": "Markdown",
   "keywords": [
