@@ -1,6 +1,7 @@
 {
   "name": "seo-aeo-geo",
   "owner": { "name": "parvadiyaswet", "url": "https://github.com/parvadiyaswet" },
+  "description": "One skill to rank on Google and in AI answers: SEO, AEO, GEO and E-E-A-T audits for websites and code.",
   "plugins": [
     {
       "name": "seo-aeo-geo",
