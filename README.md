@@ -28,6 +28,30 @@ Every audit ends with a **Search Everywhere Score (0-100)**, a category score
 table, the top 10 fixes ranked by impact and effort, and a 30/60/90-day plan.
 In fix mode it edits your code, showing a diff before each change.
 
+## Why you can trust the results
+
+- **Checked against official sources.** Every reference file lists the
+  official pages it relies on (Google Search Central, web.dev, OpenAI, Anthropic
+  and Perplexity crawler docs, schema.org, W3C) with the date they were checked.
+- **No fake perfect scores.** A check that was not run never counts as a pass.
+  Quick checks show a score range and say exactly what was not checked.
+- **No invented facts.** Fixes never make up reviews, credentials, statistics or
+  sources; missing facts become `TO CONFIRM` notes for you.
+- **Rules of thumb are labelled** as rules of thumb, and unproven ideas (such as
+  llms.txt) are marked optional.
+- **Friendly output.** Findings start with what already works, explain each
+  problem in one plain sentence, and give step-by-step fixes you can follow
+  without being an SEO expert.
+
+## See it in action
+
+A real quick audit of a live site:
+[examples/quick-audit-franchise-research-site.md](examples/quick-audit-franchise-research-site.md)
+
+New here? Start with [docs/GETTING-STARTED.md](docs/GETTING-STARTED.md), then
+grab ready-made prompts from [docs/PROMPTS.md](docs/PROMPTS.md). Stuck? See
+[docs/FAQ.md](docs/FAQ.md).
+
 ## Install
 
 **Claude Code (plugin):**
@@ -78,9 +102,20 @@ skills/seo-aeo-geo/
     aeo.md
     keywords-content-strategy.md
     audience-growth.md
+docs/
+  GETTING-STARTED.md               install and first audit in 10 minutes
+  PROMPTS.md                       copy-paste prompts for every task
+  FAQ.md                           questions and troubleshooting
+examples/
+  quick-audit-franchise-research-site.md   a real quick audit, start to finish
 AGENTS.md                          pointer for agents without skill support
+CHANGELOG.md                       what changed in each version
 .claude-plugin/                    Claude Code plugin and marketplace manifests
 ```
+
+Each reference file has step-by-step fixes with copy-paste code, a worked
+example, a plain-English glossary, and a "Sources (checked <date>)" list of the
+official pages it relies on.
 
 Only the router loads at the start, so it costs few tokens until you use it.
 

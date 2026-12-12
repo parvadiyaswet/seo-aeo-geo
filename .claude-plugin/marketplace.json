@@ -7,7 +7,7 @@
       "name": "seo-aeo-geo",
       "source": "./",
       "description": "SEO, AEO, GEO and E-E-A-T audits in one skill: score 0-100, ranked fixes, code fixes with diffs.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "license": "MIT"
     }
   ]

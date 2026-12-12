@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.1.0 (2026-12-12)
+
+Accuracy and usability release.
+
+- **Fact-checked every reference file** against official sources (Google
+  Search Central, web.dev, Chrome for Developers, OpenAI, Anthropic, Perplexity,
+  Apple, Meta, Bing, schema.org, W3C, FTC). Over 100 corrections, including:
+  Search Console's Generative AI report and AI-feature opt-out setting, Bing's
+  AI Performance report and new AI training/grounding controls, GA4's AI
+  Assistant channel, current rich-result retirements with exact dates, Event
+  and Product markup requirements, robots.txt group rules (RFC 9309), Next.js 16
+  changes (proxy.ts, image preload), Lighthouse scoring weights, the latest
+  Search Quality Rater Guidelines and YMYL categories, and FTC disclosure and
+  fake-review rules.
+- Each reference file now ends with "Sources (checked 2026-12-12)" and links
+  key claims inline. Rules of thumb are labelled as such.
+- **Much more practical:** step-by-step fixes with copy-paste code for every
+  High and Critical check (macOS/Linux and Windows), templates with
+  placeholders instead of invented facts, a worked example and a glossary in
+  every file.
+- **Friendlier output:** the skill leads with what works, explains each issue
+  in plain language, and says how to confirm each fix.
+- New docs: GETTING-STARTED, PROMPTS, FAQ, and a real example audit.
 ## 1.0.1 (2026-12-12)
 
 Fixes found by running the skill on a live site.

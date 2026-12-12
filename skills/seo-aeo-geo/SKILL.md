@@ -57,6 +57,31 @@ the overall Search Everywhere Score, the category score table, the top 10 fixes
 ranked by impact and effort, and a 30/60/90-day plan. Every finding cites its
 evidence (URL, file and line, or measured value).
 
+## How to talk to the user
+
+Most users are business owners, not SEO specialists. Be friendly, calm and
+specific.
+
+- Open with what already works, then the fixes. Never shame the site.
+- Explain every finding in one plain sentence ("why it matters") before any
+  jargon. Define a technical term the first time you use it.
+- Give each fix as numbered steps the user can follow: exact code, exact menu
+  path in their platform, or exact wording to paste.
+- Say how to confirm each fix worked (a URL to test, a tool to run, what they
+  should see).
+- Keep the summary short; put detail in the findings section.
+- If you need information, ask at most three short questions in one message.
+
+## Accuracy
+
+- Base every claim on evidence you collected in this audit or on a rule in the
+  reference files, which cite official sources with the date they were checked.
+- If a rule may have changed since that date (search engines and AI companies
+  change often), say so and, if you can browse, check the linked official page.
+- Label rules of thumb as rules of thumb. Never present a guess as a measurement.
+- Never count a check you did not run as a pass (see coverage in
+  `references/audit-workflow.md`).
+
 ## Rules
 
 - Never invent statistics, credentials, reviews, authors or sources. Content
