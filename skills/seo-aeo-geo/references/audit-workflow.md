@@ -206,6 +206,21 @@ Why the shifts:
   titles on every product page is High).
 - If a category could not be measured, mark it N/A and redistribute its weight.
 
+### 5.2a Coverage: do not score what you did not check
+
+Unchecked items must never count as passes. For every category, record
+**coverage** = checks actually run / checks in that category's checklist.
+
+- Report coverage next to each category score, for example `96 (coverage 6/22)`.
+- Cap each category score at `60 + 40 × coverage`. A category where only a
+  quarter of the checks ran can score at most 70, however clean it looked.
+- Below 20% coverage, mark the category N/A instead of scoring it.
+- Report the overall score as a range when overall coverage is under 50%:
+  the capped score as the low end, the uncapped score as the high end, and
+  say which checks would close the gap.
+- Quick mode always has low coverage, so its headline is the estimate range
+  plus the top 5 fixes, never a single confident number.
+
 ### 5.3 Score bands
 
 | Score | Band | Meaning |
@@ -289,16 +304,16 @@ Not available: <list, and how it affects confidence>
 - What to do this week
 
 ## Score table
-| Category | Score | Weight | Weighted | Top issue |
-|---|---|---|---|---|
-| Technical | | | | |
-| Performance & Accessibility | | | | |
-| On-page & Content | | | | |
-| E-E-A-T | | | | |
-| Schema | | | | |
-| GEO | | | | |
-| AEO | | | | |
-| Total | | 100 | NN | |
+| Category | Score | Coverage | Weight | Weighted | Top issue |
+|---|---|---|---|---|---|
+| Technical | | | | | |
+| Performance & Accessibility | | | | | |
+| On-page & Content | | | | | |
+| E-E-A-T | | | | | |
+| Schema | | | | | |
+| GEO | | | | | |
+| AEO | | | | | |
+| Total | | | 100 | NN (or range) | |
 
 ## Top 10 fixes
 | # | Fix | Severity | Impact | Effort | Category | Owner/where |
@@ -364,6 +379,12 @@ Only enter fix mode when the user asks for changes to be made.
 
 Use when the user gives one URL or asks for a fast check.
 
+Pick the right page. If the user only named the homepage and the site is YMYL
+or has product, service, profile or article pages that earn the money, audit
+the homepage **and** one such money page (take it from the main navigation or
+the sitemap). Trust and answer quality are judged on the money page; the
+homepage alone overstates them.
+
 1. Fetch the page, its headers, robots.txt, and check it is indexable
    (status 200, no noindex, canonical to itself or the intended URL).
 2. Title, meta description, H1, heading outline, word count, intent match.
@@ -372,10 +393,17 @@ Use when the user gives one URL or asks for a fast check.
 5. One direct answer near the top for the main question; question-led
    subheadings.
 6. AI crawler access in robots.txt; content visible without JavaScript.
-7. Mobile view and a PageSpeed Insights run if available.
+7. Mobile view and a PageSpeed Insights run. The keyless PageSpeed API is
+   often rate-limited (HTTP 429). If that happens, in order: retry once with
+   an API key (`&key=...`, free from Google Cloud Console; ask the user, never
+   invent one); else run Lighthouse locally
+   (`npx lighthouse <url> --only-categories=performance,accessibility,seo,best-practices --output=json --quiet --chrome-flags="--headless"`);
+   else mark Performance N/A and tell the user how to run it themselves.
+   Never guess Core Web Vitals.
 
-Output: score per category (estimated, flagged as single-page), the top 5
-fixes, and whether a full audit is worth running. Skip competitor analysis
+Output: score per category with its coverage (section 5.2a), the overall score
+as an estimate range, the top 5 fixes, and whether a full audit is worth
+running. Skip competitor analysis
 and the 30/60/90 plan unless asked.
 
 ### Full mode (site-wide)
