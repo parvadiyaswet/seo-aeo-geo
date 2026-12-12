@@ -1,6 +1,19 @@
-# seo-aeo-geo
+# seo-aeo-geo: SEO, AEO, GEO and E-E-A-T audits in one agent skill
+
+[![Release](https://img.shields.io/github/v/release/parvadiyaswet/seo-aeo-geo)](https://github.com/parvadiyaswet/seo-aeo-geo/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/parvadiyaswet/seo-aeo-geo?style=social)](https://github.com/parvadiyaswet/seo-aeo-geo/stargazers)
 
 **One skill to rank everywhere people search: Google, answer boxes, and AI engines.**
+
+**Quick start (Claude Code):**
+
+```
+/plugin marketplace add parvadiyaswet/seo-aeo-geo
+/plugin install seo-aeo-geo@seo-aeo-geo
+```
+
+Then ask: `Audit https://your-site.com`. Other agents: see [Install](#install).
 
 SEO + AEO + GEO + E-E-A-T audits for your website **and** your code, in one agent
 skill. Works in Claude Code, Claude.ai, OpenAI Codex, Cursor, Gemini CLI and
@@ -150,6 +163,17 @@ merged, rewritten and de-duplicated here. Licenses are in
 - **Not legal, financial or medical advice.** Notes on FTC rules, disclosures and YMYL topics explain what official sources say; ask a qualified professional about your own situation.
 - **No guarantees.** Search engines and AI assistants decide rankings and citations themselves. This project improves the odds; it cannot promise results.
 - **Trademarks.** Google, Bing, ChatGPT, OpenAI, Claude, Anthropic, Perplexity, Gemini, Copilot and other names belong to their owners and are used only to describe compatibility. This project is independent and not affiliated with or endorsed by any of them.
+## Related project
+
+[rank-everywhere](https://github.com/parvadiyaswet/rank-everywhere): a fully
+original skill with a built-in, zero-install site scanner (robots.txt verdicts
+for 16 search and AI bots) and 147 step-by-step plays.
+
+## Support the project
+
+If this skill helped your site, a star helps other people find it, and issues
+with ideas or corrections make it better for everyone.
+
 ## Contributing
 
 Issues and pull requests are welcome: new checks, corrections when search

@@ -1,0 +1,22 @@
+{
+  "name": "seo-aeo-geo",
+  "title": "seo-aeo-geo: SEO, AEO, GEO and E-E-A-T audits in one agent skill",
+  "description": "One agent skill for SEO, answer engine optimization (AEO), generative engine optimization (GEO) and E-E-A-T audits. Works in Claude Code, Codex, Cursor, Gemini CLI and Copilot.",
+  "language": "Markdown",
+  "keywords": [
+    "SEO",
+    "AEO",
+    "GEO",
+    "E-E-A-T",
+    "answer engine optimization",
+    "generative engine optimization",
+    "Claude Code skill",
+    "agent skills",
+    "AI search",
+    "schema markup"
+  ],
+  "repo_url": "https://github.com/parvadiyaswet/seo-aeo-geo",
+  "site_url": "https://parvadiyaswet.github.io/seo-aeo-geo/",
+  "author": "parvadiyaswet",
+  "author_url": "https://github.com/parvadiyaswet"
+}
