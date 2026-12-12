@@ -1,0 +1,13 @@
+{
+  "name": "seo-aeo-geo",
+  "owner": { "name": "parvadiyaswet", "url": "https://github.com/parvadiyaswet" },
+  "plugins": [
+    {
+      "name": "seo-aeo-geo",
+      "source": "./",
+      "description": "SEO, AEO, GEO and E-E-A-T audits in one skill: score 0-100, ranked fixes, code fixes with diffs.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

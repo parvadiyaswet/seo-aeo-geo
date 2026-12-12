@@ -1,0 +1,10 @@
+{
+  "name": "seo-aeo-geo",
+  "version": "1.0.0",
+  "description": "One skill to rank on Google and in AI answers: SEO, AEO, GEO and E-E-A-T audits for websites and code, with a 0-100 score and ranked fixes.",
+  "author": { "name": "parvadiyaswet", "url": "https://github.com/parvadiyaswet" },
+  "homepage": "https://github.com/parvadiyaswet/seo-aeo-geo",
+  "repository": "https://github.com/parvadiyaswet/seo-aeo-geo",
+  "license": "MIT",
+  "keywords": ["seo", "aeo", "geo", "eeat", "ai-search", "schema", "core-web-vitals", "llms-txt", "agent-skills"]
+}
